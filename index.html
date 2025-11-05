@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Three.js Bike Wheelie</title>
+	<style>
+		html, body { height: 100%; margin: 0; background: #0b0e12; color: #ddd; font-family: system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, Noto Sans, Helvetica, Arial, "Apple Color Emoji", "Segoe UI Emoji"; }
+		#info { position: fixed; left: 12px; top: 12px; padding: 8px 10px; background: rgba(0,0,0,0.4); border-radius: 6px; font-size: 14px; line-height: 1.35; }
+		canvas { display: block; }
+	</style>
+</head>
+<body>
+	<div id="info">
+		<b>Controls</b><br>
+		W/S: Move forward/back<br>
+		A/D: Turn left/right<br>
+		Space: Wheelie<br>
+		C: Toggle camera mode<br>
+		Left-click drag: Rotate (orbit mode)<br>
+		Right-click drag: Zoom (orbit mode)<br>
+		Middle-click drag: Pan (orbit mode)<br>
+		Mouse wheel: Zoom
+	</div>
+	<script type="importmap">
+	{
+		"imports": {
+			"three": "https://unpkg.com/three@0.160.0/build/three.module.js",
+			"three/addons/": "https://unpkg.com/three@0.160.0/examples/jsm/"
+		}
+	}
+	</script>
+	<script type="module" src="./src/main.js"></script>
+</body>
+</html>
+
